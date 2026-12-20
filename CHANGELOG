@@ -1,4 +1,14 @@
 # Changelog
+## [1.0.0] - 2026-12-20
+### Breaking changes
+ - N/A
+
+### New features
+ - N/A
+
+### Bug fixes
+ - Treat zero SEQNUM as absent. (7ef8feb)
+
 ## [0.1.0] - 2026-12-05
 ### Breaking changes
  - N/A
