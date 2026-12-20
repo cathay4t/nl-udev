@@ -1,6 +1,6 @@
 [package]
 name = "nl-udev"
-version = "0.1.0"
+version = "1.0.0"
 authors = ["The rust-netlink contributors"]
 edition = "2024"
 rust-version = "1.88"
